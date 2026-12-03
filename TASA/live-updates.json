@@ -1,0 +1,134 @@
+{
+  "updatedAt": "2026-12-03T17:31:20.930Z",
+  "statusPatches": {
+    "tn-hb0018-temp-tenncare-2027": {
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "lastVerifiedAction": "Filed for introduction (2026-11-23)"
+    },
+    "tn-hb0014-school-officers-2027": {
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "lastVerifiedAction": "Filed for introduction (2026-11-19)"
+    }
+  },
+  "discoveredItems": [
+    {
+      "id": "auto-fed-s5787",
+      "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
+      "title": "Medicaid Inclusion and Non-Discrimination Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-01 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicaid Inclusion and Non-Discrimination Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5787 on GovInfo."
+      ],
+      "statute": "S. 5787 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5787",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5787is"
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "at": "2026-12-03T17:31:20.930Z",
+      "id": "auto-fed-s5787",
+      "title": "Medicaid Inclusion and Non-Discrimination Act",
+      "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
+      "summary": "New federal bill auto-detected for TASA tracking: Medicaid Inclusion and Non-Discrimination Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    }
+  ],
+  "federalNotices": [
+    {
+      "id": "2026-22750",
+      "date": "2026-11-09",
+      "type": "Rule",
+      "agency": "Health and Human Services Department",
+      "title": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update, Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model, Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22750/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh"
+    },
+    {
+      "id": "2026-22743",
+      "date": "2026-11-09",
+      "type": "Rule",
+      "agency": "Health and Human Services Department",
+      "title": "Medicare and Medicaid Programs, CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies, Medicare Shared Savings Program Requirements, and Medicare Prescription Drug Inflation Rebate Program",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
+    },
+    {
+      "id": "2026-15833",
+      "date": "2026-08-04",
+      "type": "Rule",
+      "agency": "Health and Human Services Department",
+      "title": "Medicare Program, Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates, Requirements for Quality Programs, Other Policy Changes, and Adoption of Updated Versions of Certain Health Information Technology Standards",
+      "url": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
+    },
+    {
+      "id": "2026-07203",
+      "date": "2026-04-14",
+      "type": "Proposed Rule",
+      "agency": "Health and Human Services Department",
+      "title": "Medicare Program, Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates, Requirements for Quality Programs, and Other Policy Changes",
+      "url": "https://www.federalregister.gov/documents/2026/04/14/2026-07203/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
+    }
+  ],
+  "countyAlerts": [
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Final Reminder: December 1 Deadline to Adopt Local Rules of Procedure",
+      "url": "https://www.ctas.tennessee.edu/news/final-reminder-december-1-deadline-adopt-local-rules-procedure"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Robert's Rules Minute: Point of Order! Now What?",
+      "url": "https://www.ctas.tennessee.edu/news/roberts-rules-minute-point-order-now-what"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Reminder: E-Verify Requirements Change for Local Governments Beginning Jan. 1, 2027",
+      "url": "https://www.ctas.tennessee.edu/news/reminder-e-verify-requirements-change-local-governments-beginning-jan-1-2027"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "CTAS Staff Discuss Data Centers on In Touch with Tennessee Podcast",
+      "url": "https://www.ctas.tennessee.edu/news/ctas-staff-discuss-data-centers-touch-tennessee-podcast"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Reminder: Orientation Deadline Approaching for Newly Elected County Commissioners",
+      "url": "https://www.ctas.tennessee.edu/news/reminder-orientation-deadline-approaching-newly-elected-county-commissioners"
+    },
+    {
+      "source": "Tennessee EMS Official Notice",
+      "title": "Commission approves budget, tax rate",
+      "url": "https://www.bedfordcountytn.gov/news_detail_T10_R61.php"
+    },
+    {
+      "source": "Tennessee EMS Official Notice",
+      "title": "White to serve on state's Duck River planning body",
+      "url": "https://www.bedfordcountytn.gov/news_detail_T10_R57.php"
+    }
+  ],
+  "scanState": {
+    "tn115MaxHB": 27,
+    "tn115MaxSB": 9
+  }
+}

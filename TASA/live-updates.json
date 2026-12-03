@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:31:20.930Z",
+  "updatedAt": "2026-12-03T17:32:57.473Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -92,39 +92,24 @@
   ],
   "countyAlerts": [
     {
-      "source": "UT CTAS County Alert",
-      "title": "Final Reminder: December 1 Deadline to Adopt Local Rules of Procedure",
-      "url": "https://www.ctas.tennessee.edu/news/final-reminder-december-1-deadline-adopt-local-rules-procedure"
+      "source": "TASA Website",
+      "title": "Become a Member/Renew",
+      "url": "https://tennesseeambulance.com/page-1075173"
     },
     {
-      "source": "UT CTAS County Alert",
-      "title": "Robert's Rules Minute: Point of Order! Now What?",
-      "url": "https://www.ctas.tennessee.edu/news/roberts-rules-minute-point-order-now-what"
+      "source": "TASA Website",
+      "title": "2027 TASA Mid-Winter Leadership Conference and Pre-Cons",
+      "url": "https://tennesseeambulance.com/event-6904134"
     },
     {
-      "source": "UT CTAS County Alert",
-      "title": "Reminder: E-Verify Requirements Change for Local Governments Beginning Jan. 1, 2027",
-      "url": "https://www.ctas.tennessee.edu/news/reminder-e-verify-requirements-change-local-governments-beginning-jan-1-2027"
+      "source": "TASA Website",
+      "title": "2027 TASA Reimbursement Compliance Conference",
+      "url": "https://tennesseeambulance.com/event-6854769"
     },
     {
-      "source": "UT CTAS County Alert",
-      "title": "CTAS Staff Discuss Data Centers on In Touch with Tennessee Podcast",
-      "url": "https://www.ctas.tennessee.edu/news/ctas-staff-discuss-data-centers-touch-tennessee-podcast"
-    },
-    {
-      "source": "UT CTAS County Alert",
-      "title": "Reminder: Orientation Deadline Approaching for Newly Elected County Commissioners",
-      "url": "https://www.ctas.tennessee.edu/news/reminder-orientation-deadline-approaching-newly-elected-county-commissioners"
-    },
-    {
-      "source": "Tennessee EMS Official Notice",
-      "title": "Commission approves budget, tax rate",
-      "url": "https://www.bedfordcountytn.gov/news_detail_T10_R61.php"
-    },
-    {
-      "source": "Tennessee EMS Official Notice",
-      "title": "White to serve on state's Duck River planning body",
-      "url": "https://www.bedfordcountytn.gov/news_detail_T10_R57.php"
+      "source": "TASA Website",
+      "title": "UPDATE: Round #2 - RHT County Ambulance Program",
+      "url": "https://tennesseeambulance.com/News/13787471"
     }
   ],
   "scanState": {

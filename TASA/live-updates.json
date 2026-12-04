@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:32:57.473Z",
+  "updatedAt": "2026-12-04T20:54:46.351Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,70 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-fed-hr11194",
+      "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-04 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11194 on GovInfo."
+      ],
+      "statute": "H.R. 11194 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11194",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11194ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11192",
+      "citation": "H.R. 11192 (U.S. Congress, 2026-12-04)",
+      "title": "Medicare Advantage Consumer Protection and Transparency Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-04 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Advantage Consumer Protection and Transparency Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11192 on GovInfo."
+      ],
+      "statute": "H.R. 11192 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11192",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11192ih"
+        }
+      ]
+    },
     {
       "id": "auto-fed-s5787",
       "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
@@ -47,6 +111,22 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-04T20:54:46.351Z",
+      "id": "auto-fed-hr11194",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
+      "summary": "New federal bill auto-detected for TASA tracking: Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
+      "at": "2026-12-04T20:54:46.351Z",
+      "id": "auto-fed-hr11192",
+      "title": "Medicare Advantage Consumer Protection and Transparency Act",
+      "citation": "H.R. 11192 (U.S. Congress, 2026-12-04)",
+      "summary": "New federal bill auto-detected for TASA tracking: Medicare Advantage Consumer Protection and Transparency Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-03T17:31:20.930Z",
       "id": "auto-fed-s5787",
@@ -92,6 +172,31 @@
   ],
   "countyAlerts": [
     {
+      "source": "UT CTAS County Alert",
+      "title": "Final Reminder: December 1 Deadline to Adopt Local Rules of Procedure",
+      "url": "https://www.ctas.tennessee.edu/news/final-reminder-december-1-deadline-adopt-local-rules-procedure"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Robert's Rules Minute: Point of Order! Now What?",
+      "url": "https://www.ctas.tennessee.edu/news/roberts-rules-minute-point-order-now-what"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Reminder: E-Verify Requirements Change for Local Governments Beginning Jan. 1, 2027",
+      "url": "https://www.ctas.tennessee.edu/news/reminder-e-verify-requirements-change-local-governments-beginning-jan-1-2027"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "CTAS Staff Discuss Data Centers on In Touch with Tennessee Podcast",
+      "url": "https://www.ctas.tennessee.edu/news/ctas-staff-discuss-data-centers-touch-tennessee-podcast"
+    },
+    {
+      "source": "UT CTAS County Alert",
+      "title": "Reminder: Orientation Deadline Approaching for Newly Elected County Commissioners",
+      "url": "https://www.ctas.tennessee.edu/news/reminder-orientation-deadline-approaching-newly-elected-county-commissioners"
+    },
+    {
       "source": "TASA Website",
       "title": "Become a Member/Renew",
       "url": "https://tennesseeambulance.com/page-1075173"
@@ -113,7 +218,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 27,
+    "tn115MaxHB": 28,
     "tn115MaxSB": 9
   }
 }

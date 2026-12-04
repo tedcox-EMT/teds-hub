@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:21:48.859Z",
+  "updatedAt": "2026-12-04T20:13:46.285Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -145,38 +145,6 @@
       ]
     },
     {
-      "id": "auto-fed-s5787",
-      "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
-      "title": "Medicaid Inclusion and Non-Discrimination Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
-      "topic": "schools",
-      "topicLabel": "Schools & Health",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-01 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Bedford County Schools",
-        "County Health Partners",
-        "Finance Department"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Medicaid Inclusion and Non-Discrimination Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for S. 5787 on GovInfo."
-      ],
-      "statute": "S. 5787 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: S. 5787",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119s5787is"
-        }
-      ]
-    },
-    {
       "id": "auto-fed-hr11175",
       "citation": "H.R. 11175 (U.S. Congress, 2026-12-03)",
       "title": "Federal Data Center Bill of Rights Act",
@@ -205,6 +173,70 @@
         {
           "label": "GovInfo Official Bill: H.R. 11175",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr11175ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11194",
+      "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-04 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11194 on GovInfo."
+      ],
+      "statute": "H.R. 11194 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11194",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11194ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5787",
+      "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
+      "title": "Medicaid Inclusion and Non-Discrimination Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-01 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Medicaid Inclusion and Non-Discrimination Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5787 on GovInfo."
+      ],
+      "statute": "S. 5787 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5787",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5787is"
         }
       ]
     },
@@ -345,7 +377,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 27,
+    "tn115MaxHB": 28,
     "tn115MaxSB": 9
   }
 }

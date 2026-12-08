@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:36:32.307Z",
+  "updatedAt": "2026-12-08T02:07:18.733Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,38 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-tn115-hb0030",
+      "citation": "HB 0030 (115th General Assembly, 2026-12-07)",
+      "title": "Law Enforcement - As introduced, requires an annual training pay bonus supplement for eligible campus police officers and ...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "public-safety",
+      "topicLabel": "Public Safety",
+      "body": "Tennessee 115th General Assembly (Hale)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Operations",
+        "Sheriff Partners"
+      ],
+      "summary": "Law Enforcement - As introduced, requires an annual training pay bonus supplement for eligible campus police officers and public safety officers in the amount of $800. - Amends TCA Title 4, Title 38 and Section 49-7-118.",
+      "impact": "Auto-detected EMS or public safety bill from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-07. Review the bill text on capitol.tn.gov to evaluate impact on Tennessee ambulance services.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for HB 0030 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 4, Title 38 and Section 49-7-118, relative to commissioned police officers on college and university campuses.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: HB 0030 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0030&GA=115"
+        }
+      ]
+    },
     {
       "id": "auto-fed-hr11194",
       "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
@@ -111,6 +143,14 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-08T02:07:18.733Z",
+      "id": "auto-tn115-hb0030",
+      "title": "Law Enforcement - As introduced, requires an annual training pay bonus supplement for eligible campus police officers and ...",
+      "citation": "HB 0030 (115th General Assembly, 2026-12-07)",
+      "summary": "New state bill auto-detected for TASA tracking: Law Enforcement - As introduced, requires an annual training pay bonus supplement for eligible campus police officers and ...",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-04T20:54:46.351Z",
       "id": "auto-fed-hr11194",
@@ -218,7 +258,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 28,
-    "tn115MaxSB": 9
+    "tn115MaxHB": 32,
+    "tn115MaxSB": 11
   }
 }

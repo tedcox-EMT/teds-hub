@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:47:03.941Z",
+  "updatedAt": "2026-12-08T01:06:38.710Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -141,6 +141,40 @@
         {
           "label": "Tennessee General Assembly: SB 0005 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0005&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0010",
+      "citation": "SB 0010 (115th General Assembly, 2026-12-07)",
+      "title": "Taxes - As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\"",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "budget",
+      "topicLabel": "Budget & Taxes",
+      "body": "Tennessee 115th General Assembly (Oliver)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Finance Department",
+        "Property Assessor",
+        "Trustee Office",
+        "County Commission"
+      ],
+      "summary": "Taxes - As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-07. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0010 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 57 and Title 67, relative to taxation.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0010 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0010&GA=115"
         }
       ]
     },
@@ -377,7 +411,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 28,
-    "tn115MaxSB": 9
+    "tn115MaxHB": 32,
+    "tn115MaxSB": 11
   }
 }

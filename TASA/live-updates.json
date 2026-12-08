@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:07:18.733Z",
+  "updatedAt": "2026-12-08T23:36:11.756Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -46,38 +46,6 @@
       ]
     },
     {
-      "id": "auto-fed-hr11194",
-      "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
-      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "payment",
-      "topicLabel": "Payment",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-04 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "EMS Billing",
-        "Finance",
-        "Service Directors"
-      ],
-      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
-      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11194 on GovInfo."
-      ],
-      "statute": "H.R. 11194 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11194",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11194ih"
-        }
-      ]
-    },
-    {
       "id": "auto-fed-hr11192",
       "citation": "H.R. 11192 (U.S. Congress, 2026-12-04)",
       "title": "Medicare Advantage Consumer Protection and Transparency Act",
@@ -106,6 +74,70 @@
         {
           "label": "GovInfo Official Bill: H.R. 11192",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr11192ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11207",
+      "citation": "H.R. 11207 (U.S. Congress, 2026-12-08)",
+      "title": "Medicare Safe Step Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-08 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Safe Step Act of 2026.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11207 on GovInfo."
+      ],
+      "statute": "H.R. 11207 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11207",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11207ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11194",
+      "citation": "H.R. 11194 (U.S. Congress, 2026-12-04)",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-04 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11194 on GovInfo."
+      ],
+      "statute": "H.R. 11194 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11194",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11194ih"
         }
       ]
     },
@@ -143,6 +175,14 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-08T23:36:11.756Z",
+      "id": "auto-fed-hr11207",
+      "title": "Medicare Safe Step Act of 2026",
+      "citation": "H.R. 11207 (U.S. Congress, 2026-12-08)",
+      "summary": "New federal bill auto-detected for TASA tracking: Medicare Safe Step Act of 2026",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-08T02:07:18.733Z",
       "id": "auto-tn115-hb0030",
@@ -259,6 +299,6 @@
   ],
   "scanState": {
     "tn115MaxHB": 32,
-    "tn115MaxSB": 11
+    "tn115MaxSB": 13
   }
 }

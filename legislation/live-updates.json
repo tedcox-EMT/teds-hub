@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:57:12.559Z",
+  "updatedAt": "2026-12-10T02:11:11.141Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -44,6 +44,40 @@
   },
   "discoveredItems": [
     {
+      "id": "auto-tn115-hb0037",
+      "citation": "HB 0037 (115th General Assembly, 2026-12-09)",
+      "title": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanit...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "governance",
+      "topicLabel": "Governance",
+      "body": "Tennessee 115th General Assembly (Stinnett)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "County Commission",
+        "County Clerk",
+        "Election Commission",
+        "Human Resources"
+      ],
+      "summary": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanitary condition on a person's real property by publication or personal delivery if notice by mail is unsuccessful. - Amends TCA Title 5.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-09. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for HB 0037 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5, relative to property cleanup.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: HB 0037 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0037&GA=115"
+        }
+      ]
+    },
+    {
       "id": "auto-tn115-sb0010",
       "citation": "SB 0010 (115th General Assembly, 2026-12-07)",
       "title": "Taxes - As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\"",
@@ -74,6 +108,72 @@
         {
           "label": "Tennessee General Assembly: SB 0010 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0010&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5857",
+      "citation": "S. 5857 (U.S. Congress, 2026-12-09)",
+      "title": "Post-Disaster Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-09 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Post-Disaster Protection Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5857 on GovInfo."
+      ],
+      "statute": "S. 5857 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5857",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5857is"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5864",
+      "citation": "S. 5864 (U.S. Congress, 2026-12-09)",
+      "title": "Commission on Home Affordability, Disaster Risk Management, and Insurance Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-09 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Commission on Home Affordability, Disaster Risk Management, and Insurance Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5864 on GovInfo."
+      ],
+      "statute": "S. 5864 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5864",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5864is"
         }
       ]
     },
@@ -411,7 +511,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 32,
+    "tn115MaxHB": 37,
     "tn115MaxSB": 13
   }
 }

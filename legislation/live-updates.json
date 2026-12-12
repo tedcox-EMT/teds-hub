@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:09:15.996Z",
+  "updatedAt": "2026-12-12T04:58:44.517Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -141,6 +141,39 @@
         {
           "label": "GovInfo Official Bill: H.R. 8409",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s4691",
+      "citation": "S. 4691 (U.S. Congress, 2026-12-11)",
+      "title": "Disaster Communications Coordination and Preparedness Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Passed Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-11 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Disaster Communications Coordination and Preparedness Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Passed Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 4691 on GovInfo."
+      ],
+      "statute": "S. 4691 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 4691",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s4691es"
         }
       ]
     },
@@ -509,28 +542,28 @@
   "countyAlerts": [
     {
       "source": "UT CTAS County Alert",
-      "title": "Final Reminder: December 1 Deadline to Adopt Local Rules of Procedure",
-      "url": "https://www.ctas.tennessee.edu/news/final-reminder-december-1-deadline-adopt-local-rules-procedure"
+      "title": "State Seeks Local Government Input on Grant Administration",
+      "url": "https://www.ctas.tennessee.edu/news/state-seeks-local-government-input-grant-administration"
     },
     {
       "source": "UT CTAS County Alert",
-      "title": "Robert's Rules Minute: Point of Order! Now What?",
-      "url": "https://www.ctas.tennessee.edu/news/roberts-rules-minute-point-order-now-what"
+      "title": "CPA Recertification Deadline June 30, 2027",
+      "url": "https://www.ctas.tennessee.edu/news/cpa-recertification-deadline-june-30-2027"
     },
     {
       "source": "UT CTAS County Alert",
-      "title": "Reminder: E-Verify Requirements Change for Local Governments Beginning Jan. 1, 2027",
-      "url": "https://www.ctas.tennessee.edu/news/reminder-e-verify-requirements-change-local-governments-beginning-jan-1-2027"
+      "title": "Upcoming 2027 COCTP Training Opportunities",
+      "url": "https://www.ctas.tennessee.edu/news/upcoming-2027-coctp-training-opportunities"
     },
     {
       "source": "UT CTAS County Alert",
-      "title": "CTAS Staff Discuss Data Centers on In Touch with Tennessee Podcast",
-      "url": "https://www.ctas.tennessee.edu/news/ctas-staff-discuss-data-centers-touch-tennessee-podcast"
+      "title": "C.A.R.E. for Sequatchie Connects Community to Addiction Resources",
+      "url": "https://www.ctas.tennessee.edu/news/care-sequatchie-connects-community-addiction-resources"
     },
     {
       "source": "UT CTAS County Alert",
-      "title": "Reminder: Orientation Deadline Approaching for Newly Elected County Commissioners",
-      "url": "https://www.ctas.tennessee.edu/news/reminder-orientation-deadline-approaching-newly-elected-county-commissioners"
+      "title": "TDEC Seeks Public Comment on Solid Waste Plan and Proposed Rule Changes",
+      "url": "https://www.ctas.tennessee.edu/news/tdec-seeks-public-comment-solid-waste-plan-and-proposed-rule-changes"
     },
     {
       "source": "Bedford County Official Notice",
@@ -545,6 +578,6 @@
   ],
   "scanState": {
     "tn115MaxHB": 38,
-    "tn115MaxSB": 13
+    "tn115MaxSB": 16
   }
 }

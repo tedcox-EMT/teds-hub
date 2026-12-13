@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:54:54.340Z",
+  "updatedAt": "2026-12-13T04:32:59.839Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,38 +13,6 @@
     }
   },
   "discoveredItems": [
-    {
-      "id": "auto-fed-hr8409",
-      "citation": "H.R. 8409 (U.S. Congress, 2026-12-11)",
-      "title": "Post-Disaster Protection Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Passed House (Not Signed)",
-      "topic": "disaster",
-      "topicLabel": "Disaster & 911",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-11 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "EMA",
-        "911",
-        "EMS Directors"
-      ],
-      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Disaster & 911): Post-Disaster Protection Act.",
-      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Passed House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 8409 on GovInfo."
-      ],
-      "statute": "H.R. 8409 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 8409",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh"
-        }
-      ]
-    },
     {
       "id": "auto-fed-s4691",
       "citation": "S. 4691 (U.S. Congress, 2026-12-11)",
@@ -106,6 +74,70 @@
         {
           "label": "GovInfo Official Bill: H.R. 11169",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr11169ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11302",
+      "citation": "H.R. 11302 (U.S. Congress, 2026-12-12)",
+      "title": "Medicare Cancer Affordability and Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-12 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Cancer Affordability and Protection Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11302 on GovInfo."
+      ],
+      "statute": "H.R. 11302 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11302",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11302ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr8409",
+      "citation": "H.R. 8409 (U.S. Congress, 2026-12-11)",
+      "title": "Post-Disaster Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Passed House (Not Signed)",
+      "topic": "disaster",
+      "topicLabel": "Disaster & 911",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-11 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMA",
+        "911",
+        "EMS Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Disaster & 911): Post-Disaster Protection Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Passed House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 8409 on GovInfo."
+      ],
+      "statute": "H.R. 8409 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 8409",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh"
         }
       ]
     },
@@ -367,6 +399,14 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-13T04:32:59.839Z",
+      "id": "auto-fed-hr11302",
+      "title": "Medicare Cancer Affordability and Protection Act",
+      "citation": "H.R. 11302 (U.S. Congress, 2026-12-12)",
+      "summary": "New federal bill auto-detected for TASA tracking: Medicare Cancer Affordability and Protection Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-12T05:54:54.340Z",
       "id": "auto-fed-s4691",

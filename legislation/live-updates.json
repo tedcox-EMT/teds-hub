@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:04:57.036Z",
+  "updatedAt": "2026-12-15T09:21:27.272Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -78,6 +78,71 @@
       ]
     },
     {
+      "id": "auto-fed-hr11169",
+      "citation": "H.R. 11169 (U.S. Congress, 2026-12-12)",
+      "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-12 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Disabled Adult Child Medicaid Eligibility Act of 2026.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11169 on GovInfo."
+      ],
+      "statute": "H.R. 11169 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11169",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11169ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5877",
+      "citation": "S. 5877 (U.S. Congress, 2026-12-15)",
+      "title": "Federal Disaster Assistance Coordination Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-15 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Federal Disaster Assistance Coordination Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5877 on GovInfo."
+      ],
+      "statute": "S. 5877 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5877",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5877is"
+        }
+      ]
+    },
+    {
       "id": "auto-fed-s4691",
       "citation": "S. 4691 (U.S. Congress, 2026-12-11)",
       "title": "Disaster Communications Coordination and Preparedness Act",
@@ -107,38 +172,6 @@
         {
           "label": "GovInfo Official Bill: S. 4691",
           "url": "https://www.govinfo.gov/app/details/BILLS-119s4691es"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-hr11169",
-      "citation": "H.R. 11169 (U.S. Congress, 2026-12-12)",
-      "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "schools",
-      "topicLabel": "Schools & Health",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-12 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Bedford County Schools",
-        "County Health Partners",
-        "Finance Department"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Disabled Adult Child Medicaid Eligibility Act of 2026.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11169 on GovInfo."
-      ],
-      "statute": "H.R. 11169 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11169",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11169ih"
         }
       ]
     },
@@ -609,7 +642,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 38,
+    "tn115MaxHB": 39,
     "tn115MaxSB": 16
   }
 }

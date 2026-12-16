@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:29:39.204Z",
+  "updatedAt": "2026-12-16T20:41:43.418Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -74,6 +74,173 @@
         {
           "label": "Tennessee General Assembly: HB 0037 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0037&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-hb0041",
+      "citation": "HB 0041 (115th General Assembly, 2026-12-16)",
+      "title": "Marriage - As introduced, prohibits a county clerk from issuing a marriage license unless the application includes the nam...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "governance",
+      "topicLabel": "Governance",
+      "body": "Tennessee 115th General Assembly (Bulso)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "County Commission",
+        "County Clerk",
+        "Election Commission",
+        "Human Resources"
+      ],
+      "summary": "Marriage - As introduced, prohibits a county clerk from issuing a marriage license unless the application includes the name of a male contracting party and a female contracting party, states that private citizens and organizations are not required to recognize a marriage between individuals of the same sex, prohibits the board of professional responsibility from disciplining an attorney for declining to officiate a marriage between two persons of the same sex. - Amends TCA Title 17, Chapter 5 and Title 36.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for HB 0041 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 17, Chapter 5 and Title 36, relative to marriage.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: HB 0041 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0041&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0020",
+      "citation": "SB 0020 (115th General Assembly, 2026-12-16)",
+      "title": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "roads",
+      "topicLabel": "Roads & Rural",
+      "body": "Tennessee 115th General Assembly (Lowe)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Highway Department",
+        "County Mayor",
+        "Economic Development"
+      ],
+      "summary": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during a period of a state of emergency, to request the assistance of a chief administrative officer in a contiguous county for purposes of removing debris or repairing or replacing county roads and bridges or road materials, vehicles, equipment, or machinery. - Amends TCA Title 54, Chapter 7.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0020 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 54, Chapter 7, relative to assistance between county road departments.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0020 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0020&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0023",
+      "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
+      "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "Tennessee 115th General Assembly (Lamar)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare health benefit plan to provide coverage and benefits to an infant for postpartum depression screening of the infant's mother during well-child visits, authorizes the commissioner of finance and administration to seek any necessary federal waivers, approvals, or funding to implement the new coverage. - Amends TCA Title 4, Title 56, Title 63, Title 68 and Title 71.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0023 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 4, Title 56, Title 63, Title 68 and Title 71, relative to screening for maternal postpartum depression.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0023 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0023&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0024",
+      "citation": "SB 0024 (115th General Assembly, 2026-12-16)",
+      "title": "Local Government, General - As introduced, prohibits the construction of a new data center until the plans for the data ce...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "Tennessee 115th General Assembly (Campbell)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Local Government, General - As introduced, prohibits the construction of a new data center until the plans for the data center have been submitted to and approved by the affected local governmental entities, authorizes persons affected by the location of a data center to request the affected local governmental entity to hold a public hearing on any proposed new construction prior to its approval. - Amends TCA Title 7, Chapter 70 and Title 68, Chapter 211.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0024 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 7, Chapter 70 and Title 68, Chapter 211, relative to approval for data centers.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0024 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0024&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0025",
+      "citation": "SB 0025 (115th General Assembly, 2026-12-16)",
+      "title": "Taxes, Sales - As introduced, allocates all revenue generated from the state sales tax on retail sales of new or used moto...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "budget",
+      "topicLabel": "Budget & Taxes",
+      "body": "Tennessee 115th General Assembly (Pody)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Finance Department",
+        "Property Assessor",
+        "Trustee Office",
+        "County Commission"
+      ],
+      "summary": "Taxes, Sales - As introduced, allocates all revenue generated from the state sales tax on retail sales of new or used motor vehicles in excess of base tax revenues to the state highway fund. - Amends TCA Title 9, Title 54, Title 55 and Title 67.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0025 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 9, Title 54, Title 55 and Title 67, relative to the allocation of sales tax revenue for the highway fund.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0025 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0025&GA=115"
         }
       ]
     },
@@ -238,6 +405,38 @@
         {
           "label": "GovInfo Official Bill: H.R. 2805",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805eh"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11338",
+      "citation": "H.R. 11338 (U.S. Congress, 2026-12-16)",
+      "title": "Federal Land Data Center Safeguards and Community Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-16 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Federal Land Data Center Safeguards and Community Protection Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11338 on GovInfo."
+      ],
+      "statute": "H.R. 11338 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11338",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11338ih"
         }
       ]
     },
@@ -773,7 +972,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 39,
-    "tn115MaxSB": 16
+    "tn115MaxHB": 42,
+    "tn115MaxSB": 28
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:58:35.293Z",
+  "updatedAt": "2026-12-16T21:07:56.412Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -14,34 +14,35 @@
   },
   "discoveredItems": [
     {
-      "id": "auto-fed-hr11302",
-      "citation": "H.R. 11302 (U.S. Congress, 2026-12-12)",
-      "title": "Medicare Cancer Affordability and Protection Act",
-      "level": "federal",
+      "id": "auto-tn115-sb0023",
+      "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
+      "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
+      "level": "state",
       "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "stageLabel": "Filed for introduction (Not Signed)",
       "topic": "payment",
       "topicLabel": "Payment",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-12 in Congress",
+      "body": "Tennessee 115th General Assembly (Lamar)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
       "effectiveDate": null,
       "affectedOffices": [
         "EMS Billing",
         "Finance",
         "Service Directors"
       ],
-      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Cancer Affordability and Protection Act.",
-      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "summary": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare health benefit plan to provide coverage and benefits to an infant for postpartum depression screening of the infant's mother during well-child visits, authorizes the commissioner of finance and administration to seek any necessary federal waivers, approvals, or funding to implement the new coverage. - Amends TCA Title 4, Title 56, Title 63, Title 68 and Title 71.",
+      "impact": "Auto-detected EMS or public safety bill from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate impact on Tennessee ambulance services.",
       "actionSteps": [
-        "Review bill text and committee status for H.R. 11302 on GovInfo."
+        "Read the full bill text and fiscal note for SB 0023 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
       ],
-      "statute": "H.R. 11302 (Pending Federal Bill)",
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 4, Title 56, Title 63, Title 68 and Title 71, relative to screening for maternal postpartum depression.",
       "autoDiscovered": true,
       "sources": [
         {
-          "label": "GovInfo Official Bill: H.R. 11302",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11302ih"
+          "label": "Tennessee General Assembly: SB 0023 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0023&GA=115"
         }
       ]
     },
@@ -169,6 +170,38 @@
         {
           "label": "GovInfo Official Bill: S. 444",
           "url": "https://www.govinfo.gov/app/details/BILLS-119s444es"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11302",
+      "citation": "H.R. 11302 (U.S. Congress, 2026-12-12)",
+      "title": "Medicare Cancer Affordability and Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-12 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Cancer Affordability and Protection Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11302 on GovInfo."
+      ],
+      "statute": "H.R. 11302 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11302",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11302ih"
         }
       ]
     },
@@ -527,6 +560,14 @@
   ],
   "alerts": [
     {
+      "at": "2026-12-16T21:07:56.412Z",
+      "id": "auto-tn115-sb0023",
+      "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
+      "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
+      "summary": "New state bill auto-detected for TASA tracking: TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
       "at": "2026-12-16T05:58:35.293Z",
       "id": "auto-fed-hr11382",
       "title": "ICE Out of FEMA Act",
@@ -737,7 +778,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 39,
-    "tn115MaxSB": 16
+    "tn115MaxHB": 42,
+    "tn115MaxSB": 28
   }
 }

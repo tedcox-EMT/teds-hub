@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:07:16.900Z",
+  "updatedAt": "2026-12-16T05:58:35.293Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,38 +13,6 @@
     }
   },
   "discoveredItems": [
-    {
-      "id": "auto-fed-hr11169",
-      "citation": "H.R. 11169 (U.S. Congress, 2026-12-12)",
-      "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "payment",
-      "topicLabel": "Payment",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-12 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "EMS Billing",
-        "Finance",
-        "Service Directors"
-      ],
-      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Disabled Adult Child Medicaid Eligibility Act of 2026.",
-      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11169 on GovInfo."
-      ],
-      "statute": "H.R. 11169 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11169",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11169ih"
-        }
-      ]
-    },
     {
       "id": "auto-fed-hr11302",
       "citation": "H.R. 11302 (U.S. Congress, 2026-12-12)",
@@ -106,6 +74,133 @@
         {
           "label": "GovInfo Official Bill: S. 5877",
           "url": "https://www.govinfo.gov/app/details/BILLS-119s5877is"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11382",
+      "citation": "H.R. 11382 (U.S. Congress, 2026-12-16)",
+      "title": "ICE Out of FEMA Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "disaster",
+      "topicLabel": "Disaster & 911",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-16 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMA",
+        "911",
+        "EMS Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Disaster & 911): ICE Out of FEMA Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11382 on GovInfo."
+      ],
+      "statute": "H.R. 11382 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11382",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11382ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11328",
+      "citation": "H.R. 11328 (U.S. Congress, 2026-12-16)",
+      "title": "Disaster Communications Coordination and Preparedness Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "disaster",
+      "topicLabel": "Disaster & 911",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-16 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMA",
+        "911",
+        "EMS Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Disaster & 911): Disaster Communications Coordination and Preparedness Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11328 on GovInfo."
+      ],
+      "statute": "H.R. 11328 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11328",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11328ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s444",
+      "citation": "S. 444 (U.S. Congress, 2026-12-16)",
+      "title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Passed Senate (Not Signed)",
+      "topic": "workforce",
+      "topicLabel": "Workforce",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-16 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Human Resources",
+        "EMS Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Workforce): Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Passed Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 444 on GovInfo."
+      ],
+      "statute": "S. 444 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 444",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s444es"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11169",
+      "citation": "H.R. 11169 (U.S. Congress, 2026-12-12)",
+      "title": "Disabled Adult Child Medicaid Eligibility Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-12 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Disabled Adult Child Medicaid Eligibility Act of 2026.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11169 on GovInfo."
+      ],
+      "statute": "H.R. 11169 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11169",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11169ih"
         }
       ]
     },
@@ -431,6 +526,30 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-16T05:58:35.293Z",
+      "id": "auto-fed-hr11382",
+      "title": "ICE Out of FEMA Act",
+      "citation": "H.R. 11382 (U.S. Congress, 2026-12-16)",
+      "summary": "New federal bill auto-detected for TASA tracking: ICE Out of FEMA Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
+      "at": "2026-12-16T05:58:35.293Z",
+      "id": "auto-fed-hr11328",
+      "title": "Disaster Communications Coordination and Preparedness Act",
+      "citation": "H.R. 11328 (U.S. Congress, 2026-12-16)",
+      "summary": "New federal bill auto-detected for TASA tracking: Disaster Communications Coordination and Preparedness Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
+      "at": "2026-12-16T05:58:35.293Z",
+      "id": "auto-fed-s444",
+      "title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act",
+      "citation": "S. 444 (U.S. Congress, 2026-12-16)",
+      "summary": "New federal bill auto-detected for TASA tracking: Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-15T10:07:16.900Z",
       "id": "auto-fed-s5877",

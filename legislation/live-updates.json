@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:41:43.418Z",
+  "updatedAt": "2026-12-17T17:32:57.917Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -112,39 +112,6 @@
       ]
     },
     {
-      "id": "auto-tn115-sb0020",
-      "citation": "SB 0020 (115th General Assembly, 2026-12-16)",
-      "title": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "roads",
-      "topicLabel": "Roads & Rural",
-      "body": "Tennessee 115th General Assembly (Lowe)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Highway Department",
-        "County Mayor",
-        "Economic Development"
-      ],
-      "summary": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during a period of a state of emergency, to request the assistance of a chief administrative officer in a contiguous county for purposes of removing debris or repairing or replacing county roads and bridges or road materials, vehicles, equipment, or machinery. - Amends TCA Title 54, Chapter 7.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for SB 0020 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 54, Chapter 7, relative to assistance between county road departments.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: SB 0020 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0020&GA=115"
-        }
-      ]
-    },
-    {
       "id": "auto-tn115-sb0023",
       "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
       "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
@@ -241,6 +208,105 @@
         {
           "label": "Tennessee General Assembly: SB 0025 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0025&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0029",
+      "citation": "SB 0029 (115th General Assembly, 2026-12-17)",
+      "title": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by th...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "budget",
+      "topicLabel": "Budget & Taxes",
+      "body": "Tennessee 115th General Assembly (Massey)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Finance Department",
+        "Property Assessor",
+        "Trustee Office",
+        "County Commission"
+      ],
+      "summary": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by the University of Tennessee extension, the University of Tennessee Institute of Public Services, and the Tennessee State University cooperative extension program. - Amends TCA Title 67, Chapter 6.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-17. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0029 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales tax exemptions.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0029 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11338",
+      "citation": "H.R. 11338 (U.S. Congress, 2026-12-16)",
+      "title": "Federal Land Data Center Safeguards and Community Protection Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-16 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Federal Land Data Center Safeguards and Community Protection Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11338 on GovInfo."
+      ],
+      "statute": "H.R. 11338 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11338",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11338ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0020",
+      "citation": "SB 0020 (115th General Assembly, 2026-12-16)",
+      "title": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "roads",
+      "topicLabel": "Roads & Rural",
+      "body": "Tennessee 115th General Assembly (Lowe)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Highway Department",
+        "County Mayor",
+        "Economic Development"
+      ],
+      "summary": "Highways, Roads and Bridges - As introduced, authorizes a chief administrative officer of a county road department, during a period of a state of emergency, to request the assistance of a chief administrative officer in a contiguous county for purposes of removing debris or repairing or replacing county roads and bridges or road materials, vehicles, equipment, or machinery. - Amends TCA Title 54, Chapter 7.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0020 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 54, Chapter 7, relative to assistance between county road departments.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0020 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0020&GA=115"
         }
       ]
     },
@@ -405,38 +471,6 @@
         {
           "label": "GovInfo Official Bill: H.R. 2805",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805eh"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-hr11338",
-      "citation": "H.R. 11338 (U.S. Congress, 2026-12-16)",
-      "title": "Federal Land Data Center Safeguards and Community Protection Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "zoning",
-      "topicLabel": "Zoning & Land",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-16 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Codes & Planning",
-        "Utility District",
-        "County Commission"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Federal Land Data Center Safeguards and Community Protection Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11338 on GovInfo."
-      ],
-      "statute": "H.R. 11338 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11338",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11338ih"
         }
       ]
     },
@@ -972,7 +1006,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 42,
-    "tn115MaxSB": 28
+    "tn115MaxHB": 43,
+    "tn115MaxSB": 29
   }
 }

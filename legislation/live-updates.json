@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:32:57.917Z",
+  "updatedAt": "2026-12-18T17:16:38.792Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -44,40 +44,6 @@
   },
   "discoveredItems": [
     {
-      "id": "auto-tn115-hb0037",
-      "citation": "HB 0037 (115th General Assembly, 2026-12-09)",
-      "title": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanit...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "governance",
-      "topicLabel": "Governance",
-      "body": "Tennessee 115th General Assembly (Stinnett)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "County Commission",
-        "County Clerk",
-        "Election Commission",
-        "Human Resources"
-      ],
-      "summary": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanitary condition on a person's real property by publication or personal delivery if notice by mail is unsuccessful. - Amends TCA Title 5.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-09. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for HB 0037 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5, relative to property cleanup.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: HB 0037 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0037&GA=115"
-        }
-      ]
-    },
-    {
       "id": "auto-tn115-hb0041",
       "citation": "HB 0041 (115th General Assembly, 2026-12-16)",
       "title": "Marriage - As introduced, prohibits a county clerk from issuing a marriage license unless the application includes the nam...",
@@ -108,39 +74,6 @@
         {
           "label": "Tennessee General Assembly: HB 0041 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0041&GA=115"
-        }
-      ]
-    },
-    {
-      "id": "auto-tn115-sb0023",
-      "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
-      "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "schools",
-      "topicLabel": "Schools & Health",
-      "body": "Tennessee 115th General Assembly (Lamar)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Bedford County Schools",
-        "County Health Partners",
-        "Finance Department"
-      ],
-      "summary": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare health benefit plan to provide coverage and benefits to an infant for postpartum depression screening of the infant's mother during well-child visits, authorizes the commissioner of finance and administration to seek any necessary federal waivers, approvals, or funding to implement the new coverage. - Amends TCA Title 4, Title 56, Title 63, Title 68 and Title 71.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for SB 0023 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 4, Title 56, Title 63, Title 68 and Title 71, relative to screening for maternal postpartum depression.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: SB 0023 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0023&GA=115"
         }
       ]
     },
@@ -242,6 +175,73 @@
         {
           "label": "Tennessee General Assembly: SB 0029 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-hb0037",
+      "citation": "HB 0037 (115th General Assembly, 2026-12-09)",
+      "title": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanit...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "governance",
+      "topicLabel": "Governance",
+      "body": "Tennessee 115th General Assembly (Stinnett)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "County Commission",
+        "County Clerk",
+        "Election Commission",
+        "Human Resources"
+      ],
+      "summary": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanitary condition on a person's real property by publication or personal delivery if notice by mail is unsuccessful. - Amends TCA Title 5.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-09. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for HB 0037 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5, relative to property cleanup.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: HB 0037 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0037&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0023",
+      "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
+      "title": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "Tennessee 115th General Assembly (Lamar)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "TennCare - As introduced, enacts the \"Postpartum Depression Screening at Well-Child Visits Act,\" which requires a TennCare health benefit plan to provide coverage and benefits to an infant for postpartum depression screening of the infant's mother during well-child visits, authorizes the commissioner of finance and administration to seek any necessary federal waivers, approvals, or funding to implement the new coverage. - Amends TCA Title 4, Title 56, Title 63, Title 68 and Title 71.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-16. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0023 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 4, Title 56, Title 63, Title 68 and Title 71, relative to screening for maternal postpartum depression.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0023 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0023&GA=115"
         }
       ]
     },
@@ -1006,7 +1006,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 43,
+    "tn115MaxHB": 46,
     "tn115MaxSB": 29
   }
 }

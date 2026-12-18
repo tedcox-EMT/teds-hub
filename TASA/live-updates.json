@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:56:24.903Z",
+  "updatedAt": "2026-12-18T17:44:05.854Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -778,7 +778,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 43,
+    "tn115MaxHB": 46,
     "tn115MaxSB": 29
   }
 }

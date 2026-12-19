@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:16:38.792Z",
+  "updatedAt": "2026-12-19T16:25:25.112Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -175,6 +175,137 @@
         {
           "label": "Tennessee General Assembly: SB 0029 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5931",
+      "citation": "S. 5931 (U.S. Congress, 2026-12-19)",
+      "title": "Wildland Firefighter Family Benefits Fund Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Wildland Firefighter Family Benefits Fund Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5931 on GovInfo."
+      ],
+      "statute": "S. 5931 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5931",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5931is"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5930",
+      "citation": "S. 5930 (U.S. Congress, 2026-12-19)",
+      "title": "Wildland Firefighter Insurance Modernization Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Wildland Firefighter Insurance Modernization Act of 2026.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5930 on GovInfo."
+      ],
+      "statute": "S. 5930 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5930",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5930is"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11367",
+      "citation": "H.R. 11367 (U.S. Congress, 2026-12-19)",
+      "title": "Protecting Postal Service in Disaster-Impacted Communities Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "ems",
+      "topicLabel": "Public Safety & EMS",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County EMS",
+        "Sheriff's Office",
+        "Fire Departments",
+        "Emergency Management (EMA)"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Protecting Postal Service in Disaster-Impacted Communities Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11367 on GovInfo."
+      ],
+      "statute": "H.R. 11367 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11367",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11367ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11339",
+      "citation": "H.R. 11339 (U.S. Congress, 2026-12-19)",
+      "title": "Data Center Tax Abuse Prevention Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Data Center Tax Abuse Prevention Act.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11339 on GovInfo."
+      ],
+      "statute": "H.R. 11339 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11339",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih"
         }
       ]
     },
@@ -898,38 +1029,6 @@
         {
           "label": "GovInfo Official Bill: H.R. 11096",
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr11096ih"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-hr11064",
-      "citation": "H.R. 11064 (U.S. Congress, 2026-11-24)",
-      "title": "Data Center Community Empowerment Act of 2026",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "zoning",
-      "topicLabel": "Zoning & Land",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-11-24 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Codes & Planning",
-        "Utility District",
-        "County Commission"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Data Center Community Empowerment Act of 2026.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11064 on GovInfo."
-      ],
-      "statute": "H.R. 11064 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11064",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11064ih"
         }
       ]
     }

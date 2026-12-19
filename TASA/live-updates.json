@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:44:05.854Z",
+  "updatedAt": "2026-12-19T17:08:47.571Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,70 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-fed-s5966",
+      "citation": "S. 5966 (U.S. Congress, 2026-12-19)",
+      "title": "Medicare Advantage Cost Transparency Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Medicare Advantage Cost Transparency Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5966 on GovInfo."
+      ],
+      "statute": "S. 5966 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5966",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5966is"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr11367",
+      "citation": "H.R. 11367 (U.S. Congress, 2026-12-19)",
+      "title": "Protecting Postal Service in Disaster-Impacted Communities Act",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "disaster",
+      "topicLabel": "Disaster & 911",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-19 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMA",
+        "911",
+        "EMS Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Disaster & 911): Protecting Postal Service in Disaster-Impacted Communities Act.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 11367 on GovInfo."
+      ],
+      "statute": "H.R. 11367 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 11367",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11367ih"
+        }
+      ]
+    },
     {
       "id": "auto-tn115-sb0023",
       "citation": "SB 0023 (115th General Assembly, 2026-12-16)",
@@ -559,6 +623,22 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-19T17:08:47.571Z",
+      "id": "auto-fed-s5966",
+      "title": "Medicare Advantage Cost Transparency Act",
+      "citation": "S. 5966 (U.S. Congress, 2026-12-19)",
+      "summary": "New federal bill auto-detected for TASA tracking: Medicare Advantage Cost Transparency Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
+      "at": "2026-12-19T17:08:47.571Z",
+      "id": "auto-fed-hr11367",
+      "title": "Protecting Postal Service in Disaster-Impacted Communities Act",
+      "citation": "H.R. 11367 (U.S. Congress, 2026-12-19)",
+      "summary": "New federal bill auto-detected for TASA tracking: Protecting Postal Service in Disaster-Impacted Communities Act",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-16T21:07:56.412Z",
       "id": "auto-tn115-sb0023",

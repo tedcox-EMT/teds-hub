@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:41:17.771Z",
+  "updatedAt": "2026-12-21T20:42:25.441Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -175,6 +175,107 @@
         {
           "label": "Tennessee General Assembly: SB 0029 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0030",
+      "citation": "SB 0030 (115th General Assembly, 2026-12-21)",
+      "title": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of ...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "Tennessee 115th General Assembly (Walley)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of less than 50,000 to reject noncontiguous annexation of territory by a municipality by a two-thirds vote of the county legislative body within 45 days of the adoption of the annexation resolution, removes authority for noncontiguous annexation in counties having a population of 50,000 or more. - Amends TCA Title 5 and Title 6, Chapter 51.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-21. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0030 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5 and Title 6, Chapter 51, relative to annexation.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0030 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0030&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0032",
+      "citation": "SB 0032 (115th General Assembly, 2026-12-21)",
+      "title": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanit...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "governance",
+      "topicLabel": "Governance",
+      "body": "Tennessee 115th General Assembly (Hatcher)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "County Commission",
+        "County Clerk",
+        "Election Commission",
+        "Human Resources"
+      ],
+      "summary": "County Government - As introduced, authorizes a county to provide notice of a requirement to remedy a dangerous or unsanitary condition on a person's real property by publication or personal delivery if notice by mail is unsuccessful. - Amends TCA Title 5.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-21. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0032 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5, relative to property cleanup.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0032 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0032&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0034",
+      "citation": "SB 0034 (115th General Assembly, 2026-12-21)",
+      "title": "Taxes, Ad Valorem - As introduced, revises the property tax relief program for elderly low-income homeowners to provide 50...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "budget",
+      "topicLabel": "Budget & Taxes",
+      "body": "Tennessee 115th General Assembly (Hatcher)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Finance Department",
+        "Property Assessor",
+        "Trustee Office",
+        "County Commission"
+      ],
+      "summary": "Taxes, Ad Valorem - As introduced, revises the property tax relief program for elderly low-income homeowners to provide 50 percent property tax reimbursements, increases the income limit to $75,000. - Amends TCA Title 67, Chapter 5, Part 7.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-21. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0034 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 5, Part 7, relative to elderly homeowners.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0034 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0034&GA=115"
         }
       ]
     },
@@ -935,102 +1036,6 @@
           "url": "https://www.govinfo.gov/app/details/BILLS-119hr11194ih"
         }
       ]
-    },
-    {
-      "id": "auto-fed-hr11175",
-      "citation": "H.R. 11175 (U.S. Congress, 2026-12-03)",
-      "title": "Federal Data Center Bill of Rights Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "zoning",
-      "topicLabel": "Zoning & Land",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-03 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Codes & Planning",
-        "Utility District",
-        "County Commission"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Federal Data Center Bill of Rights Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11175 on GovInfo."
-      ],
-      "statute": "H.R. 11175 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11175",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11175ih"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-s5787",
-      "citation": "S. 5787 (U.S. Congress, 2026-12-01)",
-      "title": "Medicaid Inclusion and Non-Discrimination Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
-      "topic": "schools",
-      "topicLabel": "Schools & Health",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-01 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Bedford County Schools",
-        "County Health Partners",
-        "Finance Department"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Medicaid Inclusion and Non-Discrimination Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for S. 5787 on GovInfo."
-      ],
-      "statute": "S. 5787 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: S. 5787",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119s5787is"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-hr11096",
-      "citation": "H.R. 11096 (U.S. Congress, 2026-11-24)",
-      "title": "Public health Response and Emergency Detection through Integrated wastewater Community Testing Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in House (Not Signed)",
-      "topic": "zoning",
-      "topicLabel": "Zoning & Land",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-11-24 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Codes & Planning",
-        "Utility District",
-        "County Commission"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Zoning & Land): Public health Response and Emergency Detection through Integrated wastewater Community Testing Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for H.R. 11096 on GovInfo."
-      ],
-      "statute": "H.R. 11096 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: H.R. 11096",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11096ih"
-        }
-      ]
     }
   ],
   "federalNotices": [
@@ -1105,7 +1110,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 46,
-    "tn115MaxSB": 29
+    "tn115MaxHB": 47,
+    "tn115MaxSB": 34
   }
 }

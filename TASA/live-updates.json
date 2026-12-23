@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:23:42.384Z",
+  "updatedAt": "2026-12-23T19:02:59.128Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,38 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-fed-s5929",
+      "citation": "S. 5929 (U.S. Congress, 2026-12-23)",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-23 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5929 on GovInfo."
+      ],
+      "statute": "S. 5929 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5929",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5929is"
+        }
+      ]
+    },
     {
       "id": "auto-fed-hr11569",
       "citation": "H.R. 11569 (U.S. Congress, 2026-12-22)",
@@ -719,6 +751,14 @@
   ],
   "alerts": [
     {
+      "at": "2026-12-23T19:02:59.128Z",
+      "id": "auto-fed-s5929",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "citation": "S. 5929 (U.S. Congress, 2026-12-23)",
+      "summary": "New federal bill auto-detected for TASA tracking: Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
       "at": "2026-12-22T19:23:42.384Z",
       "id": "auto-fed-hr11569",
       "title": "Protecting Medicare Beneficiaries with Pre-Existing Conditions Act",
@@ -977,7 +1017,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 51,
+    "tn115MaxHB": 52,
     "tn115MaxSB": 36
   }
 }

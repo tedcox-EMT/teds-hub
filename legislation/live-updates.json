@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:38:52.719Z",
+  "updatedAt": "2026-12-23T18:34:02.898Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -43,73 +43,6 @@
     }
   },
   "discoveredItems": [
-    {
-      "id": "auto-tn115-sb0029",
-      "citation": "SB 0029 (115th General Assembly, 2026-12-17)",
-      "title": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by th...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "budget",
-      "topicLabel": "Budget & Taxes",
-      "body": "Tennessee 115th General Assembly (Massey)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Finance Department",
-        "Property Assessor",
-        "Trustee Office",
-        "County Commission"
-      ],
-      "summary": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by the University of Tennessee extension, the University of Tennessee Institute of Public Services, and the Tennessee State University cooperative extension program. - Amends TCA Title 67, Chapter 6.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-17. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for SB 0029 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales tax exemptions.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: SB 0029 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
-        }
-      ]
-    },
-    {
-      "id": "auto-tn115-sb0030",
-      "citation": "SB 0030 (115th General Assembly, 2026-12-21)",
-      "title": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of ...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "zoning",
-      "topicLabel": "Zoning & Land",
-      "body": "Tennessee 115th General Assembly (Walley)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Codes & Planning",
-        "Utility District",
-        "County Commission"
-      ],
-      "summary": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of less than 50,000 to reject noncontiguous annexation of territory by a municipality by a two-thirds vote of the county legislative body within 45 days of the adoption of the annexation resolution, removes authority for noncontiguous annexation in counties having a population of 50,000 or more. - Amends TCA Title 5 and Title 6, Chapter 51.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-21. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for SB 0030 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5 and Title 6, Chapter 51, relative to annexation.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: SB 0030 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0030&GA=115"
-        }
-      ]
-    },
     {
       "id": "auto-tn115-sb0032",
       "citation": "SB 0032 (115th General Assembly, 2026-12-21)",
@@ -175,6 +108,105 @@
         {
           "label": "Tennessee General Assembly: SB 0034 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0034&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-s5929",
+      "citation": "S. 5929 (U.S. Congress, 2026-12-23)",
+      "title": "Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-23 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Keeping Eligible Enrollees Protected under Medicaid Coverage Act of 2026.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for S. 5929 on GovInfo."
+      ],
+      "statute": "S. 5929 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: S. 5929",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5929is"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0029",
+      "citation": "SB 0029 (115th General Assembly, 2026-12-17)",
+      "title": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by th...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "budget",
+      "topicLabel": "Budget & Taxes",
+      "body": "Tennessee 115th General Assembly (Massey)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Finance Department",
+        "Property Assessor",
+        "Trustee Office",
+        "County Commission"
+      ],
+      "summary": "Taxes, Sales - As introduced, exempts from the sales and use tax the sale of services and tangible personal property by the University of Tennessee extension, the University of Tennessee Institute of Public Services, and the Tennessee State University cooperative extension program. - Amends TCA Title 67, Chapter 6.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-17. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0029 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales tax exemptions.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0029 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0029&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-tn115-sb0030",
+      "citation": "SB 0030 (115th General Assembly, 2026-12-21)",
+      "title": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of ...",
+      "level": "state",
+      "status": "pending",
+      "stageLabel": "Filed for introduction (Not Signed)",
+      "topic": "zoning",
+      "topicLabel": "Zoning & Land",
+      "body": "Tennessee 115th General Assembly (Walley)",
+      "keyDate": "2027-01-12",
+      "keyDateLabel": "115th Session convenes",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Codes & Planning",
+        "Utility District",
+        "County Commission"
+      ],
+      "summary": "Annexation - As introduced, enacts the \"Tennessee Rural Protection Act,\" which authorizes counties having a population of less than 50,000 to reject noncontiguous annexation of territory by a municipality by a two-thirds vote of the county legislative body within 45 days of the adoption of the annexation resolution, removes authority for noncontiguous annexation in counties having a population of 50,000 or more. - Amends TCA Title 5 and Title 6, Chapter 51.",
+      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-12-21. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
+      "actionSteps": [
+        "Read the full bill text and fiscal note for SB 0030 on capitol.tn.gov.",
+        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
+      ],
+      "statute": "AN ACT to amend Tennessee Code Annotated, Title 5 and Title 6, Chapter 51, relative to annexation.",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "Tennessee General Assembly: SB 0030 (115th GA)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0030&GA=115"
         }
       ]
     },
@@ -1000,40 +1032,6 @@
           "url": "https://www.govinfo.gov/app/details/BILLS-119s5864is"
         }
       ]
-    },
-    {
-      "id": "auto-tn115-hb0023",
-      "citation": "HB 0023 (115th General Assembly, 2026-11-30)",
-      "title": "Taxes, Exemption and Credits - As introduced, increases from $100 to $170 the price per item of clothing exempt from the s...",
-      "level": "state",
-      "status": "pending",
-      "stageLabel": "Filed for introduction (Not Signed)",
-      "topic": "budget",
-      "topicLabel": "Budget & Taxes",
-      "body": "Tennessee 115th General Assembly (Lamberth)",
-      "keyDate": "2027-01-12",
-      "keyDateLabel": "115th Session convenes",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Finance Department",
-        "Property Assessor",
-        "Trustee Office",
-        "County Commission"
-      ],
-      "summary": "Taxes, Exemption and Credits - As introduced, increases from $100 to $170 the price per item of clothing exempt from the sales and use tax during the annual sales tax holiday. - Amends TCA Title 67, Chapter 6.",
-      "bedfordImpact": "Auto-detected from the official Tennessee General Assembly 115th Session feed. Latest official action: Filed for introduction on 2026-11-30. Review the bill text on capitol.tn.gov to evaluate direct impact on Bedford County.",
-      "actionSteps": [
-        "Read the full bill text and fiscal note for HB 0023 on capitol.tn.gov.",
-        "Track committee assignment after the 115th General Assembly opens January 12, 2027."
-      ],
-      "statute": "AN ACT to amend Tennessee Code Annotated, Title 67, Chapter 6, relative to sales and use tax exemptions.",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "Tennessee General Assembly: HB 0023 (115th GA)",
-          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0023&GA=115"
-        }
-      ]
     }
   ],
   "federalNotices": [
@@ -1108,7 +1106,7 @@
     }
   ],
   "scanState": {
-    "tn115MaxHB": 51,
+    "tn115MaxHB": 52,
     "tn115MaxSB": 36
   }
 }

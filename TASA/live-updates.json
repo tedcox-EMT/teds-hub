@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:06:00.345Z",
+  "updatedAt": "2026-12-28T22:33:05.139Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,37 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-fed-hr4912",
+      "citation": "H.R. 4912 (U.S. Congress, 2026-12-27)",
+      "title": "Rural Health Care Capital Access Act of 2006",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Reported by House Committee (Not Signed)",
+      "topic": "health",
+      "topicLabel": "Rural Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-27 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Directors",
+        "Hospital Partners"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Rural Health): Rural Health Care Capital Access Act of 2006.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Reported by House Committee (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 4912 on GovInfo."
+      ],
+      "statute": "H.R. 4912 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 4912",
+          "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh"
+        }
+      ]
+    },
     {
       "id": "auto-fed-s5929",
       "citation": "S. 5929 (U.S. Congress, 2026-12-23)",
@@ -750,6 +781,14 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2026-12-28T22:33:05.139Z",
+      "id": "auto-fed-hr4912",
+      "title": "Rural Health Care Capital Access Act of 2006",
+      "citation": "H.R. 4912 (U.S. Congress, 2026-12-27)",
+      "summary": "New federal bill auto-detected for TASA tracking: Rural Health Care Capital Access Act of 2006",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-23T19:02:59.128Z",
       "id": "auto-fed-s5929",

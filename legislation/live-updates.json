@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:42:35.870Z",
+  "updatedAt": "2026-12-28T21:54:13.852Z",
   "statusPatches": {
     "tn-hb0010-grocery-tax-2027": {
       "status": "pending",
@@ -108,6 +108,38 @@
         {
           "label": "Tennessee General Assembly: SB 0034 (115th GA)",
           "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0034&GA=115"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr4912",
+      "citation": "H.R. 4912 (U.S. Congress, 2026-12-27)",
+      "title": "Rural Health Care Capital Access Act of 2006",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Reported by House Committee (Not Signed)",
+      "topic": "schools",
+      "topicLabel": "Schools & Health",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-27 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "Bedford County Schools",
+        "County Health Partners",
+        "Finance Department"
+      ],
+      "summary": "Newly posted Congressional bill matching Bedford County interests (Schools & Health): Rural Health Care Capital Access Act of 2006.",
+      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Reported by House Committee (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 4912 on GovInfo."
+      ],
+      "statute": "H.R. 4912 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 4912",
+          "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh"
         }
       ]
     },
@@ -997,39 +1029,6 @@
         {
           "label": "GovInfo Official Bill: S. 5857",
           "url": "https://www.govinfo.gov/app/details/BILLS-119s5857is"
-        }
-      ]
-    },
-    {
-      "id": "auto-fed-s5864",
-      "citation": "S. 5864 (U.S. Congress, 2026-12-09)",
-      "title": "Commission on Home Affordability, Disaster Risk Management, and Insurance Act",
-      "level": "federal",
-      "status": "pending",
-      "stageLabel": "Submitted / Introduced in Senate (Not Signed)",
-      "topic": "ems",
-      "topicLabel": "Public Safety & EMS",
-      "body": "U.S. Congress (GovInfo Live Feed)",
-      "keyDate": null,
-      "keyDateLabel": "Updated 2026-12-09 in Congress",
-      "effectiveDate": null,
-      "affectedOffices": [
-        "Bedford County EMS",
-        "Sheriff's Office",
-        "Fire Departments",
-        "Emergency Management (EMA)"
-      ],
-      "summary": "Newly posted Congressional bill matching Bedford County interests (Public Safety & EMS): Commission on Home Affordability, Disaster Risk Management, and Insurance Act.",
-      "bedfordImpact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in Senate (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
-      "actionSteps": [
-        "Review bill text and committee status for S. 5864 on GovInfo."
-      ],
-      "statute": "S. 5864 (Pending Federal Bill)",
-      "autoDiscovered": true,
-      "sources": [
-        {
-          "label": "GovInfo Official Bill: S. 5864",
-          "url": "https://www.govinfo.gov/app/details/BILLS-119s5864is"
         }
       ]
     }

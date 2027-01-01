@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:54:26.017Z",
+  "updatedAt": "2027-01-01T19:55:26.406Z",
   "statusPatches": {
     "tn-hb0018-temp-tenncare-2027": {
       "status": "pending",
@@ -13,6 +13,70 @@
     }
   },
   "discoveredItems": [
+    {
+      "id": "auto-fed-hr4954",
+      "citation": "H.R. 4954 (U.S. Congress, 2026-12-31)",
+      "title": "To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes.",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-31 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes..",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 4954 on GovInfo."
+      ],
+      "statute": "H.R. 4954 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 4954",
+          "url": "https://www.govinfo.gov/app/details/BILLS-107hr4954ih"
+        }
+      ]
+    },
+    {
+      "id": "auto-fed-hr6645",
+      "citation": "H.R. 6645 (U.S. Congress, 2026-12-31)",
+      "title": "Save and Strengthen Medicare Act of 2012",
+      "level": "federal",
+      "status": "pending",
+      "stageLabel": "Submitted / Introduced in House (Not Signed)",
+      "topic": "payment",
+      "topicLabel": "Payment",
+      "body": "U.S. Congress (GovInfo Live Feed)",
+      "keyDate": null,
+      "keyDateLabel": "Updated 2026-12-31 in Congress",
+      "effectiveDate": null,
+      "affectedOffices": [
+        "EMS Billing",
+        "Finance",
+        "Service Directors"
+      ],
+      "summary": "Newly posted Congressional bill matching Tennessee EMS and public safety interests (Payment): Save and Strengthen Medicare Act of 2012.",
+      "impact": "Auto-discovered from the official U.S. GovInfo Congressional Bills feed. Stage: Submitted / Introduced in House (Not Signed). Open the official GovInfo bill link to inspect full text and sponsors.",
+      "actionSteps": [
+        "Review bill text and committee status for H.R. 6645 on GovInfo."
+      ],
+      "statute": "H.R. 6645 (Pending Federal Bill)",
+      "autoDiscovered": true,
+      "sources": [
+        {
+          "label": "GovInfo Official Bill: H.R. 6645",
+          "url": "https://www.govinfo.gov/app/details/BILLS-112hr6645ih"
+        }
+      ]
+    },
     {
       "id": "auto-fed-hr4912",
       "citation": "H.R. 4912 (U.S. Congress, 2026-12-27)",
@@ -781,6 +845,22 @@
     }
   ],
   "alerts": [
+    {
+      "at": "2027-01-01T19:55:26.406Z",
+      "id": "auto-fed-hr4954",
+      "title": "To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes.",
+      "citation": "H.R. 4954 (U.S. Congress, 2026-12-31)",
+      "summary": "New federal bill auto-detected for TASA tracking: To amend title XVIII of the Social Security Act to provide for a voluntary program for prescription drug coverage under the Medicare Program, to modernize and reform payments and the regulatory structure of the Medicare Program, and for other purposes.",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
+    {
+      "at": "2027-01-01T19:55:26.406Z",
+      "id": "auto-fed-hr6645",
+      "title": "Save and Strengthen Medicare Act of 2012",
+      "citation": "H.R. 6645 (U.S. Congress, 2026-12-31)",
+      "summary": "New federal bill auto-detected for TASA tracking: Save and Strengthen Medicare Act of 2012",
+      "emailTo": "tasa-legislation-alerts@agentmail.to"
+    },
     {
       "at": "2026-12-28T22:33:05.139Z",
       "id": "auto-fed-hr4912",
